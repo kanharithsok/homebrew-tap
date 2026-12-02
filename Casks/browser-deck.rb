@@ -1,6 +1,6 @@
 cask "browser-deck" do
-  version "1.1.0"
-  sha256 "a74b6eeb44f773d1019f898b0c5c22f9df6c46f5fffe96eeba7feb646d46a100"
+  version "1.2.0"
+  sha256 "f29eaf7ebc86e8e396fa90ea6bb3245438f2acdd3f6ab99b6e362b15fdb0b598"
 
   url "https://github.com/kanharithsok/browser-deck/releases/download/v#{version}/BrowserDeck-#{version}-arm64.zip"
   name "BrowserDeck"
